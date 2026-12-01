@@ -1,10 +1,24 @@
 {
-  "checked": "2026-11-24",
-  "checked_utc": "2026-11-24T00:38:35+00:00",
+  "checked": "2026-12-01",
+  "checked_utc": "2026-12-01T03:33:46+00:00",
   "total_urls": 191,
   "total_rows": 250,
-  "dead_count": 1,
+  "dead_count": 3,
   "dead": [
+    {
+      "company": "EY",
+      "role": "EY-Parthenon Internship",
+      "url": "https://usearlycareers.ey.com/job/los-angeles/usa-ey-parthenon-strategy-and-execution-summer-consultant-2027/39053/101558399744",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "company": "Carvana",
+      "role": "Summer internship, Customer Experience",
+      "url": "https://www.carvana.com/careers/apply?gh_jid=8279204",
+      "status": 404,
+      "error": "HTTP 404"
+    },
     {
       "company": "Lessen",
       "role": "Customer Escalations Representative",
@@ -95,8 +109,15 @@
   ],
   "expired_count": 0,
   "expired": [],
-  "filled_count": 0,
-  "filled": [],
+  "filled_count": 1,
+  "filled": [
+    {
+      "company": "Salt River Project",
+      "role": "College Intern, Purchasing Services",
+      "url": "https://careers.srpnet.com/job/Tempe-College-Intern-Purchasing-Services-AZ-85280/1448333100/",
+      "says": "this position has been filled"
+    }
+  ],
   "status": {
     "https://azdot.gov/about/careers-adot": {
       "status": 403,
@@ -114,6 +135,11 @@
       "blocked": true
     },
     "https://jobs.lever.co/lessen/6e5dd77c-98d6-4ca0-a6be-b0089f7bead1": {
+      "status": 404,
+      "error": "HTTP 404",
+      "blocked": false
+    },
+    "https://usearlycareers.ey.com/job/los-angeles/usa-ey-parthenon-strategy-and-execution-summer-consultant-2027/39053/101558399744": {
       "status": 404,
       "error": "HTTP 404",
       "blocked": false
@@ -147,6 +173,11 @@
       "status": 403,
       "error": "HTTP 403, the site blocks scripted requests. Open it in a browser to confirm.",
       "blocked": true
+    },
+    "https://www.carvana.com/careers/apply?gh_jid=8279204": {
+      "status": 404,
+      "error": "HTTP 404",
+      "blocked": false
     },
     "https://www.microchip.com/en-us/about/careers/intern-and-graduate-programs": {
       "status": 403,
