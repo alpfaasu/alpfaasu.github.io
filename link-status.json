@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-15",
-  "checked_utc": "2026-12-15T10:35:13+00:00",
+  "checked": "2026-12-21",
+  "checked_utc": "2026-12-21T21:29:45+00:00",
   "total_urls": 191,
   "total_rows": 250,
   "dead_count": 9,
@@ -13,23 +13,23 @@
       "error": "HTTP 404"
     },
     {
-      "company": "NVIDIA",
-      "role": "careersUrl",
-      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
-      "status": 404,
-      "error": "HTTP 404"
-    },
-    {
-      "company": "NVIDIA",
-      "role": "University recruiting programs",
-      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
-      "status": 404,
-      "error": "HTTP 404"
-    },
-    {
       "company": "Mayo Clinic",
       "role": "Administrative Internship Program",
       "url": "https://jobs.mayoclinic.org/job/rochester/healthcare-administrative-graduate-intern/33647/101585097744",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "company": "Carvana",
+      "role": "Customer Care Advocate (New College Graduates)",
+      "url": "https://www.carvana.com/careers/apply/?gh_jid=7852604",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "company": "Carvana",
+      "role": "Customer Service Representative (New College Graduates)",
+      "url": "https://www.carvana.com/careers/apply/?gh_jid=7918958",
       "status": 404,
       "error": "HTTP 404"
     },
@@ -69,7 +69,7 @@
       "error": "RemoteDisconnected: Remote end closed connection without response"
     }
   ],
-  "blocked_count": 12,
+  "blocked_count": 18,
   "blocked": [
     {
       "company": "Bain & Company",
@@ -100,6 +100,20 @@
       "error": "HTTP 403, the site blocks scripted requests. Open it in a browser to confirm."
     },
     {
+      "company": "Intel",
+      "role": "careersUrl",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/page/f7af6f4ab7131001ecc380a588ca0000",
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm."
+    },
+    {
+      "company": "Intel",
+      "role": "Intel Internship Program",
+      "url": "https://intel.wd1.myworkdayjobs.com/External?workerSubType=dc8bf79476611087dfde99931439ae75",
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm."
+    },
+    {
       "company": "Microchip Technology",
       "role": "careersUrl",
       "url": "https://www.microchip.com/en-us/about/careers/intern-and-graduate-programs",
@@ -126,6 +140,34 @@
       "url": "https://www.axon.com/careers/early-career",
       "status": 403,
       "error": "HTTP 403, the site blocks scripted requests. Open it in a browser to confirm."
+    },
+    {
+      "company": "NVIDIA",
+      "role": "Enterprise Platform Technical Marketing Engineer Intern",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Enterprise-Platform-Technical-Marketing-Engineer-Intern---Summer-2027_JR2025907",
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm."
+    },
+    {
+      "company": "Blue Cross Blue Shield of Arizona (AZ Blue)",
+      "role": "Summer Intern roles",
+      "url": "https://bcbsaz.wd1.myworkdayjobs.com/BCBSAZCareers",
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm."
+    },
+    {
+      "company": "Maricopa County",
+      "role": "careersUrl",
+      "url": "https://maricopa.wd1.myworkdayjobs.com/MC_External",
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm."
+    },
+    {
+      "company": "Maricopa County",
+      "role": "All Maricopa County postings",
+      "url": "https://maricopa.wd1.myworkdayjobs.com/MC_External",
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm."
     },
     {
       "company": "Arizona Auditor General",
@@ -189,6 +231,21 @@
       "error": "HTTP 403, the site blocks scripted requests. Open it in a browser to confirm.",
       "blocked": true
     },
+    "https://bcbsaz.wd1.myworkdayjobs.com/BCBSAZCareers": {
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm.",
+      "blocked": true
+    },
+    "https://intel.wd1.myworkdayjobs.com/External/page/f7af6f4ab7131001ecc380a588ca0000": {
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm.",
+      "blocked": true
+    },
+    "https://intel.wd1.myworkdayjobs.com/External?workerSubType=dc8bf79476611087dfde99931439ae75": {
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm.",
+      "blocked": true
+    },
     "https://jobs.lever.co/lessen/6e5dd77c-98d6-4ca0-a6be-b0089f7bead1": {
       "status": 404,
       "error": "HTTP 404",
@@ -198,6 +255,16 @@
       "status": 404,
       "error": "HTTP 404",
       "blocked": false
+    },
+    "https://maricopa.wd1.myworkdayjobs.com/MC_External": {
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm.",
+      "blocked": true
+    },
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Enterprise-Platform-Technical-Marketing-Engineer-Intern---Summer-2027_JR2025907": {
+      "status": 429,
+      "error": "HTTP 429, the site blocks scripted requests. Open it in a browser to confirm.",
+      "blocked": true
     },
     "https://usearlycareers.ey.com/job/los-angeles/usa-ey-parthenon-strategy-and-execution-summer-consultant-2027/39053/101558399744": {
       "status": 404,
@@ -244,6 +311,16 @@
       "error": "HTTP 403, the site blocks scripted requests. Open it in a browser to confirm.",
       "blocked": true
     },
+    "https://www.carvana.com/careers/apply/?gh_jid=7852604": {
+      "status": 404,
+      "error": "HTTP 404",
+      "blocked": false
+    },
+    "https://www.carvana.com/careers/apply/?gh_jid=7918958": {
+      "status": 404,
+      "error": "HTTP 404",
+      "blocked": false
+    },
     "https://www.carvana.com/careers/apply?gh_jid=8128341": {
       "status": 404,
       "error": "HTTP 404",
@@ -258,11 +335,6 @@
       "status": 403,
       "error": "HTTP 403, the site blocks scripted requests. Open it in a browser to confirm.",
       "blocked": true
-    },
-    "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/": {
-      "status": 404,
-      "error": "HTTP 404",
-      "blocked": false
     }
   }
 }
